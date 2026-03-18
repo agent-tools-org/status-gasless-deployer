@@ -8,7 +8,7 @@
     "compile": "npx ts-node src/compile.ts",
     "deploy": "npx ts-node src/deploy.ts",
     "agent": "npx ts-node src/agent.ts",
-    "test": "npx ts-node src/compile.ts && echo 'Compilation OK'"
+    "test": "vitest run"
   },
   "dependencies": {
     "dotenv": "^16.4.7",
@@ -16,8 +16,9 @@
     "viem": "^2.21.0"
   },
   "devDependencies": {
+    "@types/node": "^22.0.0",
     "ts-node": "^10.9.2",
     "typescript": "^5.7.0",
-    "@types/node": "^22.0.0"
+    "vitest": "^4.1.0"
   }
 }
