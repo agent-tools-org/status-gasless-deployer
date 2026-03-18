@@ -1,0 +1,13 @@
+{
+  "deployer": "0x3614A5bD7f206d4f9e89c6aEdC4d774e6d534D78",
+  "contractAddress": "0x3c292072b5281ce620dcb9a519382af20fa76117",
+  "transactionHash": "0xf52fa435d897a6ca55b208577ac2f9559d2cbbb5c50f4d3a7ea57dd5f3823733",
+  "blockNumber": 17976197,
+  "gasUsed": 646137,
+  "effectiveGasPrice": 0,
+  "explorerUrl": "https://sepoliascan.status.network/tx/0xf52fa435d897a6ca55b208577ac2f9559d2cbbb5c50f4d3a7ea57dd5f3823733",
+  "contractExplorerUrl": "https://sepoliascan.status.network/address/0x3c292072b5281ce620dcb9a519382af20fa76117",
+  "network": "Status Network Sepolia",
+  "chainId": 1660990954,
+  "timestamp": "2026-03-18T16:01:33.515Z"
+}

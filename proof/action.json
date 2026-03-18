@@ -1,0 +1,15 @@
+{
+  "agent": "0x3614A5bD7f206d4f9e89c6aEdC4d774e6d534D78",
+  "contractAddress": "0x3c292072b5281ce620dcb9a519382af20fa76117",
+  "actionType": "initialization",
+  "content": "AI agent initialized — first gasless action recorded on Status Network Sepolia",
+  "contentHash": "0x76eab4f6dc4a2b1c432dfbd49de631870fff7ba2d42b6da19d40852fc6261899",
+  "transactionHash": "0xc640f4e1a596e99628bdd409ff1d21362e0c4efeccfde6eba1444304020439f7",
+  "blockNumber": 17976205,
+  "gasUsed": 230537,
+  "effectiveGasPrice": 0,
+  "explorerUrl": "https://sepoliascan.status.network/tx/0xc640f4e1a596e99628bdd409ff1d21362e0c4efeccfde6eba1444304020439f7",
+  "network": "Status Network Sepolia",
+  "chainId": 1660990954,
+  "timestamp": "2026-03-18T16:01:50.037Z"
+}
