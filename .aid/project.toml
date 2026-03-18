@@ -1,0 +1,5 @@
+[project]
+id = "status-gasless-deployer"
+profile = "standard"
+budget = "$20/day"
+verify = "npm test"

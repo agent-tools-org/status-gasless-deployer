@@ -1,0 +1,23 @@
+{
+  "name": "status-gasless-deployer",
+  "version": "1.0.0",
+  "description": "AI Agent that deploys and interacts with a smart contract on Status Network Sepolia using gasless transactions",
+  "private": true,
+  "scripts": {
+    "build": "npx tsc",
+    "compile": "npx ts-node src/compile.ts",
+    "deploy": "npx ts-node src/deploy.ts",
+    "agent": "npx ts-node src/agent.ts",
+    "test": "npx ts-node src/compile.ts && echo 'Compilation OK'"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "solc": "0.8.24",
+    "viem": "^2.21.0"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.0",
+    "@types/node": "^22.0.0"
+  }
+}
