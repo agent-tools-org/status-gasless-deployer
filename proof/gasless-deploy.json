@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-03-19T03:43:58.827Z",
+  "chain": {
+    "id": 1660990954,
+    "name": "Status Network Sepolia"
+  },
+  "deployer": "0x3614A5bD7f206d4f9e89c6aEdC4d774e6d534D78",
+  "contract": {
+    "name": "AgentActionLog",
+    "address": "0x6fb3fccb3a282a2ff7797ebf570dff7de117ba03",
+    "deployTxHash": "0xc5b7cebd7bb42ffa3e06455b8b155d10d84776445a347d0db8fad34c8580feca",
+    "deployBlock": "17997268",
+    "gasPrice": "0"
+  }
+}
