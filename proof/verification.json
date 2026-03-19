@@ -1,0 +1,13 @@
+{
+  "contractVerified": true,
+  "deployTxConfirmed": true,
+  "actionTxConfirmed": true,
+  "blockNumbers": {
+    "deploy": 17976197,
+    "action": 17976205
+  },
+  "contractAddress": "0x3c292072b5281ce620dcb9a519382af20fa76117",
+  "deployTxHash": "0xf52fa435d897a6ca55b208577ac2f9559d2cbbb5c50f4d3a7ea57dd5f3823733",
+  "actionTxHash": "0xc640f4e1a596e99628bdd409ff1d21362e0c4efeccfde6eba1444304020439f7",
+  "verifiedAt": "2026-03-19T01:06:02.891Z"
+}
