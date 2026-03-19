@@ -1,0 +1,45 @@
+{
+  "demo": true,
+  "description": "Simulated gasless deployment on Status Network Sepolia",
+  "chain": {
+    "name": "Status Network Sepolia",
+    "id": 1660990954,
+    "rpc": "https://public.sepolia.rpc.status.network",
+    "explorer": "https://sepoliascan.status.network"
+  },
+  "artifact": {
+    "abiEntryCount": 4,
+    "bytecodeLength": 5568
+  },
+  "deployProof": {
+    "deployer": "0xdddddddddddddddddddddddddddddddddddddddd",
+    "contractAddress": "0xcccccccccccccccccccccccccccccccccccccccc",
+    "transactionHash": "0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "blockNumber": 0,
+    "gasUsed": 0,
+    "effectiveGasPrice": 0,
+    "explorerUrl": "https://sepoliascan.status.network/tx/0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "contractExplorerUrl": "https://sepoliascan.status.network/address/0xcccccccccccccccccccccccccccccccccccccccc",
+    "network": "Status Network Sepolia",
+    "chainId": 1660990954,
+    "timestamp": "2026-03-19T02:15:31.342Z",
+    "simulated": true
+  },
+  "actionProof": {
+    "agent": "0xdddddddddddddddddddddddddddddddddddddddd",
+    "contractAddress": "0xcccccccccccccccccccccccccccccccccccccccc",
+    "actionType": "initialization",
+    "content": "AI agent initialized — first gasless action recorded on Status Network Sepolia",
+    "contentHash": "0x76eab4f6dc4a2b1c432dfbd49de631870fff7ba2d42b6da19d40852fc6261899",
+    "transactionHash": "0xbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "blockNumber": 0,
+    "gasUsed": 0,
+    "effectiveGasPrice": 0,
+    "explorerUrl": "https://sepoliascan.status.network/tx/0xbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "network": "Status Network Sepolia",
+    "chainId": 1660990954,
+    "timestamp": "2026-03-19T02:15:31.343Z",
+    "simulated": true
+  },
+  "generatedAt": "2026-03-19T02:15:31.343Z"
+}
