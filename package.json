@@ -8,6 +8,7 @@
     "compile": "npx ts-node src/compile.ts",
     "deploy": "npx ts-node src/deploy.ts",
     "agent": "npx ts-node src/agent.ts",
+    "verify": "npx ts-node scripts/verify-deployment.ts",
     "test": "vitest run"
   },
   "dependencies": {
